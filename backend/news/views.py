@@ -6,7 +6,7 @@ from rest_framework import status
 
 class NewsAPIView(APIView):
     def get(self, request):
-        api_key = os.environ.get('NEWS_API_KEY', 'fec9f537-f930-45a8-988e-e873ac9a5f3c')
+        api_key = os.environ.get('NEWS_API_KEY', 'YOUR_NEWS_API_KEY')
         # 1. Try to fetch from NewsAPI.ai (Event Registry) if key is present
         if api_key and api_key != 'YOUR_NEWS_API_KEY':
             url = "https://eventregistry.org/api/v1/article/getArticles"
