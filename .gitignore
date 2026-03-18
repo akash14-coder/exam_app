@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+.env/
+
+# Sensitive Information
+.env
+db.sqlite3
+
+# Build Outputs
+dist/
+build/
+*.log
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific
+.pyre_configuration
+.pyre_configuration.local
+pyrightconfig.json
+tmp/
+frontend/build_error.log
+frontend/build_fixed.log
+frontend/build_success.log
